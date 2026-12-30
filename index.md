@@ -1,6 +1,6 @@
 # Aarogyam privacy policy
 
-Last updated: 2026-12-29
+Last updated: 2026-12-30
 
 Aarogyam is made by Appala Consulting Inc. ("we"). It is a personal health dashboard that runs on your iPhone, iPad and Mac.
 
@@ -11,7 +11,7 @@ Your health data stays on your devices. We do not run a server, we do not collec
 ## What the app handles
 
 * Apple Health data (iPhone and iPad), if you connect it: steps, heart rate, sleep, weight, workouts and similar records you
-  allow on Apple's permission sheet. The app only reads; it never writes to Apple Health.
+  allow on Apple's permission sheet. If you also connect Apple Health medications, the doses you logged (taken or skipped) for the medicines you choose to share. The app only reads; it never writes to Apple Health.
 * Files you import: an Apple Health export, including Health Records such as lab results and medicines.
 * Garmin data, if you add your own Garmin Personal API key: activities and daily health numbers from your Garmin account.
 * Things you enter: goals, medicines, settings.

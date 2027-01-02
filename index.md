@@ -1,6 +1,6 @@
 # Aarogyam privacy policy
 
-Last updated: 2026-12-30
+Last updated: 2027-01-02
 
 Aarogyam is made by Appala Consulting Inc. ("we"). It is a personal health dashboard that runs on your iPhone, iPad and Mac.
 
@@ -15,6 +15,7 @@ Your health data stays on your devices. We do not run a server, we do not collec
 * Files you import: an Apple Health export, including Health Records such as lab results and medicines.
 * Garmin data, if you add your own Garmin Personal API key: activities and daily health numbers from your Garmin account.
 * Things you enter: goals, medicines, settings.
+* Reminders, if you switch them on: medicine reminders and goal nudges are notifications created on your device. They are not sent from a server, and by default the lock screen shows no medicine name or numbers.
 
 ## Where it is kept
 
@@ -30,7 +31,7 @@ Your health data stays on your devices. We do not run a server, we do not collec
 * **Medicine and lab information:** when you ask for information about a medicine, its name is sent to the U.S. National Library of
   Medicine services (RxNav and MedlinePlus). No other detail is sent.
 * **AI assistant (off by default):** if you switch on Anthropic or Google Gemini with your own key, the app shows you the exact text
-  first. When you confirm, that text (a rounded training summary with no name, labs or medicines) goes to that company, under its terms.
+  first. When you confirm, that text (a rounded training summary with no name or medicines, and no lab results unless you switched on the separate, off-by-default lab sharing setting, in which case your reviewed lab results are added and shown in the preview first) goes to that company, under its terms.
   Apple's on-device model never sends anything anywhere.
 * **Maps (off by default):** if you turn on map images, Apple Maps receives the area of the route to draw it.
 * **Apple:** TestFlight and the App Store collect their own data under Apple's policies.
